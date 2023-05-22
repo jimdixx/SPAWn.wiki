@@ -3,7 +3,7 @@
    * V levé části se nachází prokliky na ostatní části aplikace
    * v pravé části se pak nachází tlačítko pro přihlášení
 
-TODO screenshot
+[[https://github.com/jimdixx/SPAWn/blob/master/wiki_img/home.png|alt=home]]
 
 * Ostatní části aplikace jsou v tuto chvíli zpřístupněny pouze přihlášeným uživatelům (viz [Přihlášení](#Přihlášení))
 
@@ -13,34 +13,34 @@ TODO screenshot
 * Poté dojde k přesměrování na přihlašovací formulář vyžadující přihlašovací jméno a heslo
 * V případě, že uživatel nemá vytvořený uživatelský účet, je nutné ho založit kliknutím na **Sign up** pod formulářem (viz [Registrace](#Registrace))
 
-TODO screenshot
+[[https://github.com/jimdixx/SPAWn/blob/master/wiki_img/sign-in.png|alt=signin]]
 
 * Pokud se přihlášení nepovedlo, například z důvodu neplatného uživatelského jména a hesla, je uživatel upozorněn a může přihlášení provést znovu
 
-TODO screenshot
+[[https://github.com/jimdixx/SPAWn/blob/master/wiki_img/sign-in-failed.png|alt=signin-failed]]
 
 * V případě úspěšného přihlášení je uživatel přesměrován na stránku potvrzující tuto skutečnost (bude v budoucnu odstraněna)
 * V tuto chvíli jsou uživateli zpřístupněny ostatní části aplikace
 * Zároveň došlo ke změně pravé části navigační lišty, která nyní obsahuje tlačítko pro odhlášení, jméno přihlášeného uživatele a rozevírací seznam dostupných konfigurací (viz [Konfigurace](#Konfigurace))
 
-TODO screenshot
+[[https://github.com/jimdixx/SPAWn/blob/master/wiki_img/logged-in.png|alt=logged-in]]
+
+[[https://github.com/jimdixx/SPAWn/blob/master/wiki_img/nav-right-detail.png|alt=nav-right-detail]]
 
 
 # Registrace
 
 * Pro registraci je nutné vyplnit standardní formulář vyžadující uživatelské jméno, email, heslo a znovu heslo pro potvrzení.
 
-TODO screenshot
+[[https://github.com/jimdixx/SPAWn/blob/master/wiki_img/sign-up.png|alt=signup]]
 
 # Detekce
 
 * Na stánku pro spuštění detekce je možné se dostat stiskem **"Detect"** v navigační liště.
 * Po výběru [konfigurace](#Konfigurace), [projektů a anti-vzorů](#Výběr-projektů-a-anti-vzorů) je možné detekci zahájit stisknutím tlačítka **"Detect"** v dolní části
-* Následně dojde k přesměrování na stránku s výsledky detekce (viz [](#Konfigurace))
+* Následně dojde k přesměrování na stránku s výsledky detekce (viz [Zobrazení výsledků detekce](#Zobrazení-výsledků-detekce))
 
-TODO screenshot
-
-TODO screenshot
+[[https://github.com/jimdixx/SPAWn/blob/master/wiki_img/detect-button-detail.png|alt=detect-button-detail]]
 
 ## Výběr konfigurace
 
@@ -54,13 +54,15 @@ TODO screenshot
    * K tomu je možné využít zaklikávacích polí u jednotlivých projektů a anti-vzorů
    * Další možností je využití pole **"Quick Select"** umožňující rychlý výběr všech dostupných položek
 
+[[https://github.com/jimdixx/SPAWn/blob/master/wiki_img/detect.png|alt=detect]]
+
 ## Zobrazení výsledků detekce
 
 * Výsledky detekce jsou zobrazené v tabulce
 * Pokud byl daný anti-vzor v daném projektu detekován, je na příslušném místě v tabulce zobrazeno červené kolečko s fajfkou
 * V opačném případě je na příslušném místě v tabulce zobrazeno zelené kolečko s křížkem
 
-TODO screenshot
+[[https://github.com/jimdixx/SPAWn/blob/master/wiki_img/results.png|alt=tesults]]
 
 # Konfigurace
 
@@ -71,3 +73,5 @@ TODO screenshot
 
 * Na stánku nastavení konfigurací je možné se dostat stiskem **"About"** v navigační liště.
 * Tato stránka obsahuje metadata o aplikace, tedy její jednotlivé verze a autory těchto verzí
+
+[[https://github.com/jimdixx/SPAWn/blob/master/wiki_img/about.png|alt=about]]
