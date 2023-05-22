@@ -37,7 +37,7 @@ _Aktuální k 22.5.2023_
 # Detekce
 
 * Na stánku pro spuštění detekce je možné se dostat stiskem **"Detect"** v navigační liště.
-* Po výběru [konfigurace](#Konfigurace), [projektů a anti-vzorů](#Výběr-projektů-a-anti-vzorů) je možné detekci zahájit stisknutím tlačítka **"Detect"** v dolní části
+* Po výběru [konfigurace](#Výběr-konfigurace), [projektů a anti-vzorů](#Výběr-projektů-a-anti-vzorů) je možné detekci zahájit stisknutím tlačítka **"Detect"** v dolní části
 * Následně dojde k přesměrování na stránku s výsledky detekce (viz [Zobrazení výsledků detekce](#Zobrazení-výsledků-detekce))
 
 [[https://github.com/jimdixx/SPAWn/blob/master/wiki_img/detect-button-detail.png|alt=detect-button-detail]]
