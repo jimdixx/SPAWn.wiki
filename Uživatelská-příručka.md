@@ -56,6 +56,11 @@ TODO screenshot
 
 ## Zobrazení výsledků detekce
 
+* Výsledky detekce jsou zobrazené v tabulce
+* Pokud byl daný anti-vzor v daném projektu detekován, je na příslušném místě v tabulce zobrazeno červené kolečko s fajfkou
+* V opačném případě je na příslušném místě v tabulce zobrazeno zelené kolečko s křížkem
+
+TODO screenshot
 
 # Konfigurace
 
