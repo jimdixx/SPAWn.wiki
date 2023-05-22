@@ -1,3 +1,5 @@
+_Aktuální k 22.5.2023_
+
 * Po spuštění aplikace se otevře domovská stránka obsahující základní informace o projektu Software Process Anti-pattern Detector (SPADe).
 * V horní části se pak nachází navigační lišta.
    * V levé části se nachází prokliky na ostatní části aplikace
