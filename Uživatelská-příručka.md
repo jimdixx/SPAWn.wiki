@@ -25,8 +25,6 @@
 
 [[https://github.com/jimdixx/SPAWn/blob/master/wiki_img/logged-in.png|alt=logged-in]]
 
-[[https://github.com/jimdixx/SPAWn/blob/master/wiki_img/nav-right-detail.png|alt=nav-right-detail]]
-
 
 # Registrace
 
@@ -46,6 +44,8 @@
 
 * Každá detekce je spuštěná s aktuálně vybranou konfigurací v pravé části navigační lišty. Tuto konfiguraci je možné měnit jednoduchým rozkliknutím seznamu a vybráním požadované konfigurace
 * Je také možné vytvářet či upravovat dostupné konfigurace (viz [Zobrazení výsledků detekce](#Zobrazení-výsledků-detekce))
+
+[[https://github.com/jimdixx/SPAWn/blob/master/wiki_img/nav-right-detail.png|alt=nav-right-detail]]
 
 ## Výběr projektů a anti-vzorů
 
