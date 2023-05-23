@@ -1,6 +1,6 @@
 # Potřebné nástroje
 
-* npm
+* Node.js
 
 # Instalace 
 
